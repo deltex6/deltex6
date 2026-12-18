@@ -14,9 +14,15 @@ JavaScript
 
 <b>Frameworks & Environments:</b>
 
-- C#: .NET | ASP.NET Core MVC | Razor Pages
+- C#: .NET | ASP.NET Core MVC | Razor Pages | Identity
 
-- Python: PyCharm | Anaconda Navigator
+- Python: PyCharm
+
+</br>
+
+<b>Databases:</b>
+
+- PostgreSQL
 
 </br>
 
@@ -27,13 +33,14 @@ Git |
 Github |
 Github Actions |
 
-AI: Github Copilot | Agentic coding | MCP Servers
+AI: Github Copilot | Agentic coding - agents, instructions, MCP servers
 
 </br>
 
 <b>Tools & libraries for Python:</b>
 Conda\Pip |
-Pillow |
+Pillow (PIL) |
+scikit-image |
 Numpy |
 imagecodecs |
 
