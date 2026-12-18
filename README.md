@@ -9,8 +9,7 @@
 <b>Languages:</b> 
 C# |
 Python |
-C++ |
-JavaScript
+C++
 
 <b>Frameworks & Environments:</b>
 
@@ -27,22 +26,22 @@ JavaScript
 </br>
 
 <b>Tools & DevOps:</b>
-Docker |
-Docker Compose |
-Git | 
-Github |
-Github Actions |
+- Docker | Docker Compose
+- Git | Github | Github Actions
 
-AI: Github Copilot | Agentic coding - agents, instructions, MCP servers
+<b>AI:</b>
+- Github Copilot
+- Agentic coding - agents, instructions, MCP servers
 
 </br>
 
 <b>Tools & libraries for Python:</b>
-Conda\Pip |
-Pillow (PIL) |
-scikit-image |
-Numpy |
-imagecodecs |
+- Conda\Pip
+- Pillow (PIL)
+- scikit-image
+- matplotlib
+- Numpy
+- imagecodecs
 
 </br>
 
